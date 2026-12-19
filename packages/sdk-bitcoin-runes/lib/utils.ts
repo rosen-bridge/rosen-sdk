@@ -168,11 +168,7 @@ export const isTaproot = (address: string): boolean => {
  * @returns boolean
  */
 export const isValidBitcoinRunesAddress = (address: string) => {
-  const isTaprootBool = isTaproot(address);
-
-  const isNativeSegwitBool = isNativeSegWit(address);
-
-  return isTaprootBool || isNativeSegwitBool;
+  return isTaproot(address) || isNativeSegWit(address);
 };
 
 /**
