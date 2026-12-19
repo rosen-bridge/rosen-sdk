@@ -39,7 +39,7 @@ export class InvalidUtxoTaprootInfoException extends Error {
 export class InvalidTaprootInfoException extends Error {
   constructor(address: string) {
     super(
-      `The provided address [${address}] is invalid. For taproot addresses should provide a valid internalPubkey in taprootScriptInfo.`,
+      `Cannot resolve Taproot address [${address}]: a valid internalPubkey must be provided in taprootScriptInfo.`,
     );
   }
 }
