@@ -28,6 +28,15 @@ abstract class AbstractRosenChainSDK<
   };
 
   /**
+   * unwraps values on the CHAIN
+   * @param wrappedValue
+   * @param tokenId
+   */
+  unwrapValue = (wrappedValue: bigint, tokenId: string): bigint => {
+    return this.tokenMap.unwrapAmount(tokenId, wrappedValue, this.CHAIN).amount;
+  };
+
+  /**
    * generates an unsigned lock transaction on CHAIN
    * @param tokenId
    * @param toChain
